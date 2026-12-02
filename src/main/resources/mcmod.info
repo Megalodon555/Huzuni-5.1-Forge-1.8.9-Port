@@ -1,0 +1,16 @@
+[
+{
+  "modid": "huzuni",
+  "name": "Huzuni",
+  "description": "Huzuni - Forge Edition! (wow).",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Halalaboos", "brendan", "Keplerqq"],
+  "credits": "Keplerqq for the Forge 1.8.9 port; ZachShelly for giving us hope",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
